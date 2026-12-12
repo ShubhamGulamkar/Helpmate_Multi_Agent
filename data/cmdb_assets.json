@@ -1,0 +1,22 @@
+[
+  {
+    "asset_id": "APP-CRM-001",
+    "asset_name": "CRM Application",
+    "asset_type": "Application",
+    "environment": "Production",
+    "owner": "Enterprise Applications",
+    "status": "Active",
+    "criticality": "High",
+    "dependencies": ["Authentication Service", "Customer Database"]
+  },
+  {
+    "asset_id": "APP-VPN-001",
+    "asset_name": "Corporate VPN",
+    "asset_type": "Application",
+    "environment": "Production",
+    "owner": "Network Operations",
+    "status": "Active",
+    "criticality": "High",
+    "dependencies": ["Identity Provider", "VPN Gateway"]
+  }
+]
